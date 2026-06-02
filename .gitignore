@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Generated outputs
+results/
+layout/
+Timelapse/
+
+# Large geospatial files
+*.tif
+*.tiff
+*.gif
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temp / editor
+*.tmp
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.h5

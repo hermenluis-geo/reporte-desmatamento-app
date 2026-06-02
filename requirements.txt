@@ -1,0 +1,17 @@
+avocado-framework
+xarray
+rasterio
+geopandas
+numpy
+pyyaml
+earthengine-api
+geemap
+fiona
+matplotlib
+imageio
+imageio-ffmpeg
+contextily
+streamlit>=1.35
+streamlit-folium>=0.20
+folium>=0.16
+plotly>=5.20

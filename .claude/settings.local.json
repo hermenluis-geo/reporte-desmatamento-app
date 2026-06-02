@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(firecrawl:firecrawl-scrape)",
+      "Skill(firecrawl:firecrawl-scrape:*)"
+    ]
+  }
+}
